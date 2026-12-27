@@ -18,7 +18,7 @@ may be discarded). We determine the maximum prefix length exactly for
 | 4 | 55 | exact maximum |
 | 5 | 69 | exact maximum |
 | 6 | 280 | explicit witness, maximality open |
-| 7 | 314 | explicit witness, maximality open |
+| 7 | 314 | explicit witness, maximality open; NOT a long prefix — see correction below |
 
 Witnesses are in `results.json`. Cap 7 is the largest cap ruled out for an
 infinite basis by Borwein–Choi–Chu (limsup at least 8); cap 8 is the first
@@ -74,3 +74,13 @@ Exactness for caps 2–5 rests on exhaustive DFS (two implementations agree);
 no formal proof certificate (e.g. DRAT) is included. Caps 6–7 are lower
 bounds only. Nothing here bears on whether cap 8 (or any cap) admits an
 infinite basis.
+
+## Correction (reviewer note, Erdős Problem a Day review, 2026-12-27, submission 80b3eo: VERIFIED)
+
+The maxima 5, 12, 55, 69 and the cap-6/cap-7 witnesses stand, but the
+cap-7 prefix length 314 must not be presented as a long prefix: Table 3
+of Borwein, Choi and Chu (2006) gives sets implying a cap-7 prefix of
+length at least 328 (reviewer, 2026-12-27; cited here). Our 314 witness
+is therefore only an explicit witness below the already-known length,
+and any wording above suggesting otherwise is withdrawn. Still
+finite/partial, not a complete solution, no prize.
